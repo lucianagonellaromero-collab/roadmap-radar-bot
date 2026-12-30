@@ -1,0 +1,16 @@
+{
+  "name": "radar-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Slack bot: weekly product radar + @bot lookup by module or feature, from Slack and Notion.",
+  "scripts": {
+    "test": "node test/run.mjs && node test/modules.mjs && node test/followup.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^1.5.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
